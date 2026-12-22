@@ -1,10 +1,6 @@
-# Istana Frozen Food & AA Dimsum
-
 Aplikasi web pemesanan online (ambil di toko), kasir (POS), manajemen stok, dan pemantauan penjualan untuk **Istana Frozen Food & AA Dimsum**.
 
-## Struktur Folder (E.13)
-
-- `docs/` — Dokumen spesifikasi (`PROJECT_TOKO_DIMSUM.docx`) dan ekspor desain UI (`docs/design/`).
+## Struktur Folder
 - `backend/` — REST API menggunakan Express.js, Prisma ORM, dan PostgreSQL.
 - `frontend/` — Aplikasi SPA React 18 (Vite + Tailwind CSS) untuk area Pelanggan, Staff Kasir, dan Admin.
 
