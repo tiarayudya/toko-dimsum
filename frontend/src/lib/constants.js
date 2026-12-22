@@ -1,0 +1,54 @@
+/**
+ * Konstanta bersama aplikasi (disalin dari backend/src/config/constants.js).
+ */
+
+export const ROLES = {
+  ADMIN: 'ADMIN',
+  STAFF: 'STAFF',
+};
+
+export const ORDER_SOURCE = {
+  ONLINE: 'ONLINE',
+  KASIR: 'KASIR',
+};
+
+export const ORDER_STATUS = {
+  MENUNGGU: 'MENUNGGU',
+  DIPROSES: 'DIPROSES',
+  SELESAI: 'SELESAI',
+};
+
+export const PAYMENT_METHOD = {
+  CASH: 'CASH',
+  TRANSFER_QRIS: 'TRANSFER_QRIS',
+};
+
+export const STOCK_MOVEMENT_TYPE = {
+  IN: 'IN',
+  SALE: 'SALE',
+  ADJUST_IN: 'ADJUST_IN',
+  ADJUST_OUT: 'ADJUST_OUT',
+  RETURN: 'RETURN',
+};
+
+export const STOCK_STATUS = {
+  AMAN: 'AMAN',
+  MENIPIS: 'MENIPIS',
+  HABIS: 'HABIS',
+};
+
+export const ERROR_CODES = {
+  VALIDATION_ERROR: 'VALIDATION_ERROR',
+  UNAUTHORIZED: 'UNAUTHORIZED',
+  FORBIDDEN: 'FORBIDDEN',
+  STORE_CLOSED: 'STORE_CLOSED',
+  SLOT_INVALID: 'SLOT_INVALID',
+  STOCK_INSUFFICIENT: 'STOCK_INSUFFICIENT',
+  NOT_FOUND: 'NOT_FOUND',
+};
+
+export const PICKUP_LEAD_MINUTES = 30;
+export const PICKUP_SLOT_INTERVAL_MINUTES = 30;
+export const LOW_PORTION_THRESHOLD = 3;
+export const MAX_NOTE_LENGTH = 100;
+export const MAX_UPLOAD_SIZE_BYTES = 2 * 1024 * 1024;
